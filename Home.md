@@ -1,1 +1,1 @@
-Welcome to the booleYou-client wiki!
+<h1>What is booleYou?<\h1>
