@@ -8,18 +8,18 @@ Maybe we don't actually need this, I'll skip for now
 
 <h3>For Users
 
-How to install and run software
+<a href="https://github.com/arift/booleYou-client/wiki/How-to-Install-and-Run-Software" target="_blank">How to install and run software</a>
 
-Beta Features
+<a href="https://github.com/arift/booleYou-client/wiki/Beta-Features" target="_blank">Beta Features</a>
 
-Known Issues
+<a href="https://github.com/arift/booleYou-client/wiki/Known-Issues" target="_blank">Known Issues</a>
 
 <h3>For Developers
 
-Development Assumptions
+<a href="https://github.com/arift/booleYou-client/wiki/Development-Assumptions" target="_blank">Development Assumptions</a>
 
-How to install and edit the code
+<a href="https://github.com/arift/booleYou-client/wiki/Installing-and-editing-Source-Code" target="_blank">How to install and edit the code</a>
 
-Issue tracking
+<a href="https://github.com/arift/booleYou-client/wiki/Issue-Tracking" target="_blank">Issue tracking</a>
 
-Testing
+<a href="https://github.com/arift/booleYou-client/wiki/Testing" target="_blank">Testing</a>
