@@ -4,8 +4,22 @@ booleYou is a mobile oriented social media application which allows users to com
 
 <h3>Introduction
 
-<h3>For Developers
+Maybe we don't actually need this, I'll skip for now
 
 <h3>For Users
 
-<h3>Features
+How to install and run software
+
+Beta Features
+
+Known Issues
+
+<h3>For Developers
+
+Development Assumptions
+
+How to install and edit the code
+
+Issue tracking
+
+Testing
