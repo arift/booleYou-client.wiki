@@ -1,1 +1,1 @@
-Before developing for booleYou, it is assumed that you have some knowlegde of HTML, Javascript, CSS, and MongoDB. This project uses Node and Ionic, the download and installation of these frameworks is described in this documentation.
+Before developing for the booleYou client, it is assumed that you have some knowlegde of HTML, Javascript, and CSS. This project Ionic, the download and installation of this frameworks is described in this documentation.
