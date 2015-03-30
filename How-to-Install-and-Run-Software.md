@@ -1,6 +1,6 @@
 There are several ways to download the booleYou beta release. For Android devices, you may download the apk file and “sideload” it to your device or emulation. You may also simulate the application using the PhoneGap app. iOS devices only allow for PhoneGap simulation due to restrictions imposed by the operating system. Detailed instructions are below.
 
-<h4>Android - using the .apk file (Emulated or Physical)
+<h4>Android - using the .apk file (Emulated or Physical)</h4>
 
 1. First make sure make sure you have allowed the installation of apps from “unknown sources.” Usually this setting is found under Security.
  
@@ -8,7 +8,7 @@ There are several ways to download the booleYou beta release. For Android device
  
 3. Using a file browser app, locate the .apk file you just downloaded and install it.
 
-<h4>Android/iOS using PhoneGap Developer App
+<h4>Android/iOS using PhoneGap Developer App</h4>
 
 1. Go to Play Store or iOS App Store.
 
