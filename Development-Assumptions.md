@@ -1,1 +1,1 @@
-TODO
+Before developing for booleYou, it is assumed that you have some knowlegde of HTML, Javascript, CSS, and MongoDB. Ionic and Node are also used in this project, but instructions for download and installation are included in this wiki.
