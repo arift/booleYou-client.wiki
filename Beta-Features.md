@@ -25,20 +25,20 @@ booleYou is currently in Beta. As such the app doesn't have the functionality or
  
 <h4>Bitstream Functionality</h4>
 
-<ul>
-<li>Posting from a valid account</li>
+<dl>
+<dt>Posting from a valid account</dt>
 
-By using the post bar found at the bottom of the Bitstream you can post a booleOut. Begin by populating the hashtag input field with multiple hashtag phrases. Then to simultaneously assign a bit to your post and submit the post press either the 1 or 0 button found to the left of the hashtag input field.
+<dd>By using the post bar found at the bottom of the Bitstream you can post a booleOut. Begin by populating the hashtag input field with multiple hashtag phrases. Then to simultaneously assign a bit to your post and submit the post press either the 1 or 0 button found to the left of the hashtag input field.<dd>
 
-<li>Display a global bitstream of all posts</li>
+<dt>Display a global bitstream of all posts</dt>
 
-By going to the bitstream tab you display a global bitstream. This includes a set number of the most recently posted booleOuts by all booleUsers.
+<dd>By going to the bitstream tab you display a global bitstream. This includes a set number of the most recently posted booleOuts by all booleUsers.</dd>
 
-<li>Replying to booleOut on the bitstream</li>
+<dt>Replying to booleOut on the bitstream</dt>
 
-By pressing the Reply button found at the bottom of each booleOut displayed on the bitstream you may post a reply to that booleOut.
+<dd>By pressing the Reply button found at the bottom of each booleOut displayed on the bitstream you may post a reply to that booleOut.</dd>
 
-</ul>
+</dl>
 
 <h4>Future Functionality</h4>
 
