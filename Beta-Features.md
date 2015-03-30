@@ -4,24 +4,24 @@ booleYou is currently in Beta. As such the app doesn't have the functionality or
 
 <h4>Profile Functionality</h4>
 
-<ul>
-<li>Create profile using Sign Up page</li>
+<dl>
+<dt>Create profile using Sign Up page</dt>
 
-Potential users can create their own account which includes information about their name, bitname, birthday, email address, birthday, gender, and a securely hashed password. 
+<dd>Potential users can create their own account which includes information about their name, bitname, birthday, email address, birthday, gender, and a securely hashed password.</dd>
 
-<li>Log into existing profile using Login page</li>
+<dt>Log into existing profile using Login page</dt>
 
-Existing users can log into their account by inputting their bitname and password. They are then redirected to the global bitstream
+<dd>Existing users can log into their account by inputting their bitname and password. They are then redirected to the global bitstream.</dd>
 
-<li>View profile information, including sign up date, name, and bitname of any user by clicking on one of their booleOuts in the bitstream</li>
+<dt>View profile information, including sign up date, name, and bitname of any user by clicking on one of their booleOuts in the bitstream</dt>
 
-While viewing the bitstream you can click on a booleOut to view the booleUsers profile page. 
+<dd>While viewing the bitstream you can click on a booleOut to view the booleUsers profile page.</dd>
 
-<li>View your own profile information by going to the profile tab</li>
+<dt>View your own profile information by going to the profile tab</dt>
 
-By clicking on the Profile tab in the app you can view your own profile information. You can resume viewing the bitstream by clicking on the bitstream tab.
+<dd>By clicking on the Profile tab in the app you can view your own profile information. You can resume viewing the bitstream by clicking on the bitstream tab.</dd>
 
-</ul>
+</dl>
  
 <h4>Bitstream Functionality</h4>
 
