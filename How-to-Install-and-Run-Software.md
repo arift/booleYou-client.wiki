@@ -16,4 +16,4 @@ There are several ways to download the booleYou beta release. For Android device
 
 3. Download PhoneGap Developer app by Adobe and install it.
 
-4. Launch the app and type in booleyou-client.herokuapp.com [UPDATE NEEDED]for the server address and tap connect.
+4. Launch the app and type in booleyou-client.herokuapp.com in the server address field and tap connect. This will display the most recent live version of the app, alternatively booleyou-client-beta.herokuapp.com can be entered to access the beta version of the app.
