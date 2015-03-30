@@ -32,7 +32,7 @@ booleYou is currently in Beta. As such the app doesn't have the functionality or
 
 <dt>Display a global bitstream of all posts</dt>
 
-<dd>By going to the bitstream tab you display a "global bitstream." This view displays the most recent booleOuts composed by any booleUser.</dd>
+<dd>By going to the bitstream tab you display a "global bitstream." This view displays the most recent booleOuts composed by the booleYou community.</dd>
 
 <dt>Replying to booleOut on the bitstream</dt>
 
