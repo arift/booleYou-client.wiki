@@ -2,4 +2,3 @@ The following is a list of known issues which may affect the user experience. Th
 
 * New users must login immediately after creating a new account.
 * Very little information is currently displayed on profile pages.
-* List of replies can't be toggled closed once it has been opened.
