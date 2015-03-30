@@ -1,7 +1,10 @@
-<h3>Getting started
+<h3>Overview
 
-<h3>Your first post
+booleYou is a mobile oriented social media application which allows users to communicate using a Twitter inspired extreme limited communication platform (XLCP). This repository contains all client-side code for booleYou. The server side code repository can be found (here)[https://github.com/arift/booleYou-server]  
+<h3>Introduction
 
-<h3>Customizing your profile
+<h3>For Developers
 
-Coming soon!
+<h3>For Users
+
+<h3>Features
