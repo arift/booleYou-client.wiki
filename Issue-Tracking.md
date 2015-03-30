@@ -1,1 +1,1 @@
-Issue tracking is done using the built in issue tracking feature of GitHub.
+The issue tracking database for both the server and client can be found on the GitHub pages for each.  The issues can be found in the right hand side bar under “Issues.”
