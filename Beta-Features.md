@@ -15,6 +15,7 @@ booleYou is currently in Beta. As such the app doesn't have the functionality or
 
 <ul>
 <li>Posting from a valid account</li>
+something something something
 <li>Displaying a global bitstream of all posts</li>
 <li>Replying to posts on the bitstream</li> 
 </ul>
