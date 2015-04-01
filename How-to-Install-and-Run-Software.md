@@ -4,7 +4,7 @@ There are several ways to download the booleYou beta release. For Android device
 
 1. First make sure make sure you have allowed the installation of apps from “unknown sources.” Usually this setting is found under Security.
  
-2. Download the .apk file located <a href="https://drive.google.com/open?id=0BwaMmHaUTje2MGhwMVZiZ1JYN2c&authuser=1" target="_blank">here</a> [UPDATE NEEDED] to your phone.
+2. Download the .apk file located <a href="https://drive.google.com/open?id=0B4eRr2h1iPLLaGxpSEgzQ0tOc2c&authuser=1" target="_blank">here</a> to your phone.
  
 3. Using a file browser app, locate the .apk file you just downloaded and install it.
 
