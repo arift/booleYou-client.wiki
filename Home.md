@@ -7,7 +7,7 @@ booleYou is a mobile oriented social media application which allows users to com
 
 <a href="https://github.com/arift/booleYou-client/wiki/How-to-Install-and-Run-Software" target="_blank">How to install and run software</a>
 
-<a href="https://github.com/arift/booleYou-client/wiki/Beta-Features" target="_blank">1.0 Features</a>
+<a href="https://github.com/arift/booleYou-client/wiki/1.0-Features" target="_blank">1.0 Features</a>
 
 <a href="https://docs.google.com/document/d/1nRgZKo_571uYrIOWz7sZdAhNl8Nt8r8zssHO2-3Q028/edit?usp=sharing" target="_blank">User Manual</a>
 
