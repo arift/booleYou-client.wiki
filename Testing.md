@@ -3,7 +3,7 @@ System Testing
 ==============
 We used end-to-end testing framework nightwatchjs to simulate user actions mentioned in the requirement and checks the result. There are 4 tests:
 
-### 1. Seeing bitstream: 
+###### 1. Seeing bitstream: 
 User goes to welcome page -> click on log in -> enters username and password -> see BitStream page.
 2. **Seeing profile**:
 
