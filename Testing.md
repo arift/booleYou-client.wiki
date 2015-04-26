@@ -14,6 +14,7 @@ User goes to welcome page -> click on log in -> enters username and password -> 
 
 #### Configuration:
 Install [nightwatchjs](http://nightwatchjs.org/) by using **npm install** in the project root folder or globally install by **npm install -g nightwatch**
+
 Your device must have Mozilla Firefox.
 
 #### How to run:
