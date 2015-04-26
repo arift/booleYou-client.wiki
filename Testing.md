@@ -1,6 +1,6 @@
 System Testing
 ==============
-We used end-to-end testing framework **nightwatchjs** to simulate user actions mentioned in the requirement on Firefox environment and checks the result. This server is developed and tested on Mac OS. There are 4 tests in test/usecase.js file:
+We used end-to-end testing framework **nightwatchjs** to simulate user actions mentioned in the requirement on **Firefox** environment and checks the result. This server is developed and tested on **Mac OS**. There are 4 tests in test/usecase.js file:
 
 ##### 1. Seeing bitstream: 
 User goes to welcome page -> click on log in -> enters username and password -> see BitStream page.
