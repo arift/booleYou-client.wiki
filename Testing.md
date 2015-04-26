@@ -3,7 +3,7 @@ System Testing
 ==============
 End-to-End testing. 
 
-Install nightwatchjs using npm install.
+Install [nightwatchjs](http://nightwatchjs.org/) using npm install.
 Selenium server is in the root folder selenium-server-standalone-2.45.0.jar.
 You must have installed Firefox.
 
