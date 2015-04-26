@@ -3,7 +3,7 @@ System Testing
 ==============
 End-to-End testing. 
 We used end-to-end testing framework nightwatchjs to simulate user actions mentioned in the requirement and checks the result. There are 4 tests:
-1. User goes to welcome page -> click on log in -> enters username and password -> see BitStream page.
+..* User goes to welcome page -> click on log in -> enters username and password -> see BitStream page.
 2. User goes to welcome page -> click on log in -> enters username and password -> see BitStream page -> click on Profile tab -> see Profile page.
 3. User goes to welcome page -> click on log in -> enters username and password -> see BitStream page -> click on Popular tab -> see Popular page.
 4. User goes to welcome page -> click on log in -> enters username and password -> see BitStream page -> enter booleOut text -> click on post booleOut with bit 1 -> see the posted booleOut in the BitStream page.
