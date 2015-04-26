@@ -1,7 +1,16 @@
 
 System Testing
 ==============
+End-to-End testing. 
 
+Install nightwatchjs using npm install.
+Selenium server is in the root folder selenium-server-standalone-2.45.0.jar.
+You must have installed Firefox.
+
+1. Start selenium server by java -jar selenium-server-standalone-2.45.0.jar.
+2. From the root folder run ./test/nightwatch --test ./test/usecase.js.
+
+Start the ser
 
 Unit Testing
 ============
