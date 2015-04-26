@@ -6,15 +6,16 @@ We used end-to-end testing framework nightwatchjs to simulate user actions menti
 + User goes to welcome page -> click on log in -> enters username and password -> see BitStream page -> click on Profile tab -> see Profile page.
 + User goes to welcome page -> click on log in -> enters username and password -> see BitStream page -> click on Popular tab -> see Popular page.
 + User goes to welcome page -> click on log in -> enters username and password -> see BitStream page -> enter booleOut text -> click on post booleOut with bit 1 -> see the posted booleOut in the BitStream page.
-<br />
-<br />
+
 Configuration:
 Install [nightwatchjs](http://nightwatchjs.org/) by using npm install or globally install by npm install -g nightwatch.
 Selenium server is in the root folder.
 You must have installed Firefox.
 
 How to run:
+
 1. Start selenium server by java -jar selenium-server-standalone-2.45.0.jar
+
 2. From the root folder of client, run ./test/nightwatch --test ./test/usecase.js
 
 
