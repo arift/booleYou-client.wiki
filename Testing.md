@@ -13,6 +13,8 @@ User goes to welcome page -> click on log in -> enters username and password -> 
 User goes to welcome page -> click on log in -> enters username and password -> see BitStream page -> enter booleOut text -> click on post booleOut with bit 1 -> see the posted booleOut in the BitStream page.
 
 #### Configuration:
+Pull the latest version of Client.
+
 Install [nightwatchjs](http://nightwatchjs.org/) by using **npm install** in the project root folder or globally install by **npm install -g nightwatch**
 
 Your device must have Mozilla Firefox.
