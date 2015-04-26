@@ -23,7 +23,7 @@ Your device must have Mozilla Firefox.
 
 #####For Mac, Linux:
 1. Go to the project root folder.
-2. Open a terminal and run selenium server by **java -jar selenium-server-standalone-2.45.0.jar** , keep it running.
+2. Open a terminal and run [selenium server by](http://www.seleniumhq.org/) **java -jar selenium-server-standalone-2.45.0.jar** , keep it running.
 3. Start a new terminal and go to the project root folder, run **./test/nightwatch --test ./test/usecase.js**
 
 #####For Windows: 
