@@ -26,7 +26,7 @@ For Mac, Linux:
 2. Open a terminal and run selenium server by **java -jar selenium-server-standalone-2.45.0.jar** , keep it running.
 3. Start a new terminal, run **./test/nightwatch --test ./test/usecase.js**
 
-For Windiws: check this [link]http://nightwatchjs.org/guide#running-tests
+For Windiws: check this [link](http://nightwatchjs.org/guide#running-tests)
 
 Unit Testing
 ============
