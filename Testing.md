@@ -27,7 +27,7 @@ Your device must have Mozilla Firefox.
 3. Start a new terminal, run **./test/nightwatch --test ./test/usecase.js**
 
 #####For Windows: 
-It is really complicated process. Please use linux or windows if possible. 
+It is really complicated process. Please use linux or Mac if possible. 
 You have to change the file name nightwatch to nightwatch.js. Rename the test folder as tests, or change configuration in the nightwatch.json file. To run: please check this [link](http://nightwatchjs.org/guide#running-tests)
 
 Unit Testing
