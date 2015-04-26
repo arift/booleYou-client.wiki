@@ -3,13 +3,13 @@ System Testing
 ==============
 We used end-to-end testing framework nightwatchjs to simulate user actions mentioned in the requirement and checks the result. There are 4 tests:
 
-###### 1. Seeing bitstream: 
+##### 1. Seeing bitstream: 
 User goes to welcome page -> click on log in -> enters username and password -> see BitStream page.
-######2. Seeing profile:
+#####2. Seeing profile:
 User goes to welcome page -> click on log in -> enters username and password -> see BitStream page -> click on Profile tab -> see Profile page.
-######3. Seeing Popular hashtags:
+#####3. Seeing Popular hashtags:
 User goes to welcome page -> click on log in -> enters username and password -> see BitStream page -> click on Popular tab -> see Popular page.
-######4. Posting booleOut:
+#####4. Posting booleOut:
 
 User goes to welcome page -> click on log in -> enters username and password -> see BitStream page -> enter booleOut text -> click on post booleOut with bit 1 -> see the posted booleOut in the BitStream page.
 
