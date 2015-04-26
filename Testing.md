@@ -1,7 +1,6 @@
-****
 System Testing
 ==============
-We used end-to-end testing framework nightwatchjs to simulate user actions mentioned in the requirement on Firefox environment and checks the result. There are 4 tests in test/usecase.js file:
+We used end-to-end testing framework **nightwatchjs** to simulate user actions mentioned in the requirement on Firefox environment and checks the result. There are 4 tests in test/usecase.js file:
 
 ##### 1. Seeing bitstream: 
 User goes to welcome page -> click on log in -> enters username and password -> see BitStream page.
@@ -14,12 +13,12 @@ User goes to welcome page -> click on log in -> enters username and password -> 
 User goes to welcome page -> click on log in -> enters username and password -> see BitStream page -> enter booleOut text -> click on post booleOut with bit 1 -> see the posted booleOut in the BitStream page.
 
 #### Configuration:
-Install [nightwatchjs](http://nightwatchjs.org/) by using npm install or globally install by npm install -g nightwatch.
+Install [nightwatchjs](http://nightwatchjs.org/) by using **npm install** in the project root folder or globally install by **npm install -g nightwatch**
 Your device must have Mozilla Firefox.
 
 #### How to run:
-1. Start selenium server by java -jar selenium-server-standalone-2.45.0.jar
-2. From the root folder of client, run ./test/nightwatch --test ./test/usecase.js
+1. Start selenium server by **java -jar selenium-server-standalone-2.45.0.jar**
+2. From the root folder of client, run **./test/nightwatch --test ./test/usecase.js**
 
 
 Unit Testing
