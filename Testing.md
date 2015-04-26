@@ -2,11 +2,11 @@
 System Testing
 ==============
 End-to-End testing. 
-We used end-to-end testing framework nightwatchjs to simulate user actions mentioned in the requirement. There are 4 tests.
-1. User goes to welcome page, click on log in, enters username and password -> and sees the BitStream page.
-2. User log in and sees the BitStream page.
-3. User log in and sees the BitStream page.
-4. User log in and sees the BitStream page.
+We used end-to-end testing framework nightwatchjs to simulate user actions mentioned in the requirement and checks the result. There are 4 tests:
+1. User goes to welcome page -> click on log in -> enters username and password -> see BitStream page.
+2. User goes to welcome page -> click on log in -> enters username and password -> see BitStream page -> click on Profile tab -> see Profile page.
+3. User goes to welcome page -> click on log in -> enters username and password -> see BitStream page -> click on Popular tab -> see Popular page.
+4. User goes to welcome page -> click on log in -> enters username and password -> see BitStream page -> enter booleOut text -> click on post booleOut with bit 1 -> see the posted booleOut in the BitStream page.
 
 Configuration:
 Install [nightwatchjs](http://nightwatchjs.org/) by using npm install or globally install by npm install -g nightwatch.
