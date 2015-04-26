@@ -29,6 +29,7 @@ Your device must have Mozilla Firefox.
 #####For Windows: 
 It is really complicated process. Please use linux or Mac if possible. 
 Here is a brief overview. No guarantee that it would work. 
+
 1. Change the file name nightwatch to nightwatch.js and place it in the root folder. 
 2. Create a new folder called tests and place the test/usecase.js file in it. 
 3. To run, run **node nightwatch.js** in the root folder: please check this [link](http://nightwatchjs.org/guide#running-tests) for more info.
