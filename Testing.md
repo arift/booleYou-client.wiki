@@ -18,7 +18,7 @@ Install [nightwatchjs](http://nightwatchjs.org/) by using **npm install** in the
 Your device must have Mozilla Firefox.
 
 #### How to run:
-1. Start selenium server by **java -jar selenium-server-standalone-2.45.0.jar**
+1. Start selenium server by **java -jar selenium-server-standalone-2.45.0.jar** and keep it running.
 2. From the root folder of client, run **./test/nightwatch --test ./test/usecase.js**
 
 
