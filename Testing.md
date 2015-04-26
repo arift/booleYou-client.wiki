@@ -2,15 +2,20 @@
 System Testing
 ==============
 End-to-End testing. 
+We used end-to-end testing framework nightwatchjs to simulate user actions mentioned in the requirement. There are 4 tests.
+1. User log in and sees the BitStream page.
+1. User log in and sees the BitStream page.
+1. User log in and sees the BitStream page.
 
-Install [nightwatchjs](http://nightwatchjs.org/) using npm install.
-Selenium server is in the root folder selenium-server-standalone-2.45.0.jar.
+Configuration:
+Install [nightwatchjs](http://nightwatchjs.org/) by using npm install or globally install by npm install -g nightwatch.
+Selenium server is in the root folder.
 You must have installed Firefox.
 
-1. Start selenium server by java -jar selenium-server-standalone-2.45.0.jar.
-2. From the root folder run ./test/nightwatch --test ./test/usecase.js.
+How to run:
+1. Start selenium server by java -jar selenium-server-standalone-2.45.0.jar
+2. From the root folder of client, run ./test/nightwatch --test ./test/usecase.js
 
-Start the ser
 
 Unit Testing
 ============
