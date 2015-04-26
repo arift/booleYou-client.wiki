@@ -5,8 +5,10 @@ Unit tests are currently not well supported by the Ionic framework. As a result 
 Our team has been working hard to manual test booleYou. There are a series of front-end manual tests for every page that we develop: 
 
    -The Back Button on the welcome Screen: On the welcome screen, after a user clicks on the sign up page OR login page, a back button button (populated by ionic.history) should appear on the top left of on the page that is clicked on. When the back button is selected, the app should go back to the welcome screen.
-   -Invalid notification on the sign up page: On the sign up page, if the email is an invalid format or if the username already exists in the database or if any required fields aren't populated, then the invalid fields will shake. For example if the email, password and name fields aren't populated by the user BUT the user clicks the sign up button, then those three specific fields will shake in order to notify the user that it is required.
-   -Invalid bitname/password in the login page: if the user enters an invalid bitname/password combination, then the app will shake the fields and turn red.
+   
+-Invalid notification on the sign up page: On the sign up page, if the email is an invalid format or if the username already exists in the database or if any required fields aren't populated, then the invalid fields will shake. For example if the email, password and name fields aren't populated by the user BUT the user clicks the sign up button, then those three specific fields will shake in order to notify the user that it is required.
+   
+-Invalid bitname/password in the login page: if the user enters an invalid bitname/password combination, then the app will shake the fields and turn red.
 
    -On the bitsteam page: 
       -pull to refresh shows a loading icon when the bitstream is stretched from the top
