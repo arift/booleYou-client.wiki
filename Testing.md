@@ -1,3 +1,11 @@
+
+System Testing
+==============
+
+
+Unit Testing
+============
+
 For our testing tools we're using mocha, should, and supertest libraries to help us test our booleYou client. These libraries are installed as devDependencies in our package.json file. To install all dependencies, including the devDependencies, enter npm install (in the client directory). In order to run all of the client side tests, simply enter npm test. This will run all of the tests on the client side. The test should complete within few seconds. The tests ensure the pages are populated with the appropriate data and that the links direct users to the appropriate pages.
 
 Unit tests are currently not well supported by the Ionic framework. As a result our testing suite is mostly system and integration tests. While this is not ideal, the high level nature of Ionic means that unit tests are not critical to test coverage as most low level logic is taken care of by the framework.
