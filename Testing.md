@@ -15,7 +15,6 @@ You must have installed Firefox.
 How to run:
 
 1. Start selenium server by java -jar selenium-server-standalone-2.45.0.jar
-
 2. From the root folder of client, run ./test/nightwatch --test ./test/usecase.js
 
 
