@@ -21,6 +21,8 @@ Your device must have Mozilla Firefox.
 
 #### How to run: 
 
+note: If your Internet speed is too slow, the tests might fail.
+
 #####For Mac, Linux:
 1. Go to the project root folder.
 2. Open a terminal and go to the project root folder, run [selenium server](http://www.seleniumhq.org/) by **java -jar selenium-server-standalone-2.45.0.jar** , keep it running.
